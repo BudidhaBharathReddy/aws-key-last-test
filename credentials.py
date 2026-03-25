@@ -1,0 +1,4 @@
+# dummy credentials for testing
+
+AWS_ACCESS_KEY_ID = "PASTE_YOUR_ACCESS_KEY"
+AWS_SECRET_ACCESS_KEY = "PASTE_YOUR_SECRET_KEY"
